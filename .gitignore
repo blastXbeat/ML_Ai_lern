@@ -1,0 +1,32 @@
+# ========================
+# Python / Jupyter
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ========================
+# Virtual Environment
+# ========================
+Lib/
+Scripts/
+Include/
+share/
+etc/
+pyvenv.cfg
+
+# ========================
+# Data (ignored, link will be provided)
+# ========================
+data/
+
+# ========================
+# OS files (Windows)
+# ========================
+Thumbs.db
+Desktop.ini
+
+#ignore  pdf
+learning_pdf/
+GDSC_induction_tasks/transformers_advanced_Q1/
