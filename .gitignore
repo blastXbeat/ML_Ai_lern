@@ -30,3 +30,8 @@ Desktop.ini
 #ignore  pdf
 learning_pdf/
 report/
+
+#ignore kyle yangs learning files
+Kylie_Yang_learning/Copy_of_fcc_bikes_regression.ipynb
+Kylie_Yang_learning/Copy_of_fcc_MAGIC_example.ipynb
+Kylie_Yang_learning/Copy_of_fcc_seeds_unsupervised.ipynb
